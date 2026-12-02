@@ -1,0 +1,19 @@
+apiVesrion: v1
+kind: ReplicationController
+metadata:
+  name: myapp-rc
+
+spec:
+  replicas: 5
+  selector:
+    app: myapp
+    template:
+      metadata:
+        labels:
+          app: myapp
+          spec:
+            containers:
+              - name: nginx-container
+                image: nginx
+                ports:
+                  - containerPort: 80
