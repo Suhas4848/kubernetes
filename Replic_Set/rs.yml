@@ -1,8 +1,8 @@
-apiVersion : app/v1
+apiVersion : apps/v1
 
 kind : ReplicaSet
 
-metadeta :
+metadata :
   name : my-rs
 
 spec : 
