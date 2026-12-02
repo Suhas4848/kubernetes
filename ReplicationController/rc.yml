@@ -9,7 +9,7 @@ spec:
     app: myapp
     template:
       metadata:
-        selector:
+        labels:
           app: myapp
       spec:
         containers:
