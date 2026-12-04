@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: Recreate-Deployment
+  name: recreate-Deployment
 
 spec:
   replicas: 6
@@ -9,15 +9,15 @@ spec:
     type: Recreate
   selector:
     matchLabels:
-      app: myapp
+      app: recreate
   template:
     metadata:
       labels:
-        app: myapp
+        app: recreate
 
     spec:
       containers:
-        - name: myapp-container
+        - name: recreate-container
           image: ecommerce-cartify:v1.0
           ports:
             - containerPort: 80
