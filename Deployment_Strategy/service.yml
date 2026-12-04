@@ -1,13 +1,13 @@
-apiVersion : v1
-kind : service
-meatdata : 
-  name : recreate-svc
+apiVersion: v1
+kind: Service
+metadata:
+  name: Recreate-Service
 
-spec :
-  typr : NodePOrt
-  selcector : 
-    app : recreate-Deployment
-  ports :
-    - port : 80
-      targetPort : 80
-      nodePort : 30001  
+spec:
+  type: NodePort
+  selector:
+    app: Recreate-Deployment
+  ports:
+    - port: 80
+      targetPort: 80
+      nodePort: 30001
